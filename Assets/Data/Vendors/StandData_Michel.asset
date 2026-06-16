@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a54ff5dbf06754ec0b6e80b92b009800, type: 3}
+  m_Name: StandData_Michel
+  m_EditorClassIdentifier: Assembly-CSharp::StandData
+  vendorName: 
+  vendorInventory:
+  - uniqueID: michel_001
+    itemData: {fileID: 11400000, guid: ecbfcc3d65cc642f59f3d8e05947647a, type: 2}
+    state: 0
+    revealedTags: []
+  - uniqueID: michel_002
+    itemData: {fileID: 11400000, guid: ecbfcc3d65cc642f59f3d8e05947647a, type: 2}
+    state: 0
+    revealedTags: []
+  - uniqueID: michel_003
+    itemData: {fileID: 11400000, guid: ecbfcc3d65cc642f59f3d8e05947647a, type: 2}
+    state: 0
+    revealedTags: []
+  - uniqueID: michel_004
+    itemData: {fileID: 11400000, guid: e2029597036794b23abf50c3c43c2c37, type: 2}
+    state: 0
+    revealedTags: []
+  - uniqueID: michel_005
+    itemData: {fileID: 11400000, guid: 961027d7f3f5a4099b768d5a621a540b, type: 2}
+    state: 0
+    revealedTags: []
+  - uniqueID: michel_006
+    itemData: {fileID: 11400000, guid: e2029597036794b23abf50c3c43c2c37, type: 2}
+    state: 0
+    revealedTags: []
+  - uniqueID: michel_007
+    itemData: {fileID: 11400000, guid: 961027d7f3f5a4099b768d5a621a540b, type: 2}
+    state: 0
+    revealedTags: []
+  - uniqueID: michel_006
+    itemData: {fileID: 11400000, guid: e2029597036794b23abf50c3c43c2c37, type: 2}
+    state: 0
+    revealedTags: []
+  maxItemsOnDisplay: 8
+  decorPrefab: {fileID: 6298210338066880617, guid: cfaa263739cc548ee920a60f4aa0e45c, type: 3}
+  decorOffset: {x: 0, y: 0, z: 0}

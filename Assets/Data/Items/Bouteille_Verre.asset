@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ac1047e4a8c64afc8766eaa1cdb2300, type: 3}
+  m_Name: Bouteille_Verre
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Bouteille en Verre
+  description: Une bouteille vide
+  basePrice: 5
+  visibleTags:
+  - bouteille
+  - vert
+  - "allong\xE9"
+  inHandTags:
+  - verre
+  - fin
+  hiddenTags: []
+  gridSize: {x: 1, y: 2, z: 1}
+  prefab: {fileID: 1476769240893155646, guid: 47f9a8bff301946f7895d631778d0280, type: 3}
+  inspectionRotation: {x: 270, y: 0, z: 0}

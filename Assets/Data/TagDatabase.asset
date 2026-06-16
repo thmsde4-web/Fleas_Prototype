@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f1155ea4b14144a286a12671e70ca84, type: 3}
+  m_Name: TagDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::TagDatabase
+  categories:
+  - categoryName: Forme
+    color: {r: 0.033079147, g: 0, b: 1, a: 1}
+    tags:
+    - bol
+    - rond
+    - "allong\xE9"
+    - cylindre
+  - categoryName: Couleur
+    color: {r: 1, g: 0.5358716, b: 0, a: 1}
+    tags:
+    - orange
+    - vert
+    - gris
+  - categoryName: "Mati\xE8re"
+    color: {r: 0.6698113, g: 0.6698113, b: 0.6698113, a: 1}
+    tags:
+    - ceramique
+    - verre
+    - "m\xE9tal"
+    - bois
+  - categoryName: Maker
+    color: {r: 1, g: 0.0990566, b: 0.9625622, a: 1}
+    tags:
+    - artisanal
+    - vintage
+    - signature
+  - categoryName: Dommage
+    color: {r: 1, g: 0, b: 0.20549631, a: 1}
+    tags:
+    - "chibr\xE9"
+    - vide
+    - "cass\xE9"
